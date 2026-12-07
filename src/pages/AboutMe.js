@@ -21,7 +21,7 @@ const AboutMe = () => {
         className="max-w-4xl text-center bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 shadow-lg mb-10"
       >
         <p className="text-lg md:text-lg text-gray-300 leading-relaxed">
-          I am an <span className="text-purple-400 font-semibold">Associate Software Engineer</span> focused on 
+          <span className="text-purple-400 font-semibold">SDE</span> focused on 
           building <span className="text-white font-semibold">scalable backend systems</span> and 
           <span className="text-pink-400 font-semibold"> AI-driven applications</span>.
         </p>
@@ -42,9 +42,9 @@ const AboutMe = () => {
 
           <p className="text-gray-300 text-sm leading-relaxed">
             Built applications including a 
-            <span className="text-white font-semibold"> Code Editor</span>, 
-            <span className="text-white font-semibold"> Real-time Chat Application</span>, and an 
-            <span className="text-white font-semibold"> AI-powered Test Case Generator</span>, 
+            <span className="text-pink-400 font-semibold"> Code Editor</span>, 
+            <span className="text-pink-400 font-semibold">Real-time Chat Application</span>, and an 
+            <span className="text-pink-400 font-semibold"> AI-powered Test Case Generator</span>, 
             along with other full-stack and AI-driven projects, focusing on performance, scalability, and clean architecture.
           </p>
         </motion.div>
@@ -75,18 +75,20 @@ const AboutMe = () => {
           className="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-lg 
           hover:shadow-[0_0_25px_rgba(168,85,247,0.4)] transition"
         >
-          <h5 className="text-xl font-semibold text-purple-400 mb-4">
-            💼 Experience
-          </h5>
+          
+        <h5 className="text-xl font-semibold text-purple-400 mb-4">
+          💼 Experience
+        </h5>
 
-          <p className="text-gray-300 text-sm leading-relaxed">
-            Currently working at 
-            <span className="text-white font-semibold"> Emids</span>, building 
-            <span className="text-purple-400 font-semibold"> AI-enabled backend systems</span> using 
-            <span className="text-white font-semibold"> Java Spring Boot</span>, 
-            designing REST APIs and integrating LLM-based solutions.
-          </p>
+        <p className="text-gray-300 text-sm leading-relaxed">
+          Working at
+          <span className="text-white font-semibold"> Russell Tobin (Amazon Client)</span>,
+          contributing to
+          <span className="text-purple-400 font-semibold"> AI-powered employee applications</span>
+          using Strands Agents, Amazon Bedrock, and AWS Lambda.
+        </p>
         </motion.div>
+
 
         <motion.div
           initial={{ opacity: 0, x: 80 }}

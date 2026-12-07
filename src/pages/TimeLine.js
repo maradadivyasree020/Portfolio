@@ -36,7 +36,7 @@ const Timeline = () => {
               </h3>
 
               <p className="text-gray-300 mt-2">
-                 Rusell Tobin - Amazon (Client)
+                 Russell Tobin - Amazon (Client)
               </p>
 
               <p className="text-purple-400 mt-2 text-sm">
@@ -44,8 +44,8 @@ const Timeline = () => {
               </p>
 
               <ul className="mt-4 text-gray-300 text-sm space-y-2 list-disc list-inside">
-                <li>Built an AI-powered employee assistant using Strands Agents and Amazon Bedrock.</li>
-                <li>ntegrated 22+ specialized AI agents with intent-based routing on AWS Lambda.</li>
+                <li>Developed an AI-powered employee assistant using Strands Agents and Amazon Bedrock.</li>
+                <li>Integrated 22+ specialized AI agents with intent-based routing on AWS Lambda.</li>
                 <li>Implemented RAG-based context filtering to improve response relevance and accuracy.</li>
               </ul>
 
